@@ -8,25 +8,25 @@
 class NexaClipPortable < Formula
   desc "Cross-platform clipboard manager (portable binary)"
   homepage "https://github.com/SosomLab/nexa-clip"
-  version "0.2.13"
+  version "0.2.14"
   # PolyForm Noncommercial 1.0.0 — SPDX 식별자가 있다(오픈소스 라이선스는 아니다).
   license "PolyForm-Noncommercial-1.0.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/SosomLab/nexa-clip/releases/download/v0.2.13/nexa-clip-0.2.13-macos-arm64-portable.tar.gz"
-      sha256 "9796d83e42dc961e773654cca391a92197e25bf5caad2ab0fb7ae1d70132fb95"
+      url "https://github.com/SosomLab/nexa-clip/releases/download/v0.2.14/nexa-clip-0.2.14-macos-arm64-portable.tar.gz"
+      sha256 "93dfd77e5ef9d82350356f0176a06ab98aa527a32f5706ee0d52b5bd962efccb"
     end
     on_intel do
-      url "https://github.com/SosomLab/nexa-clip/releases/download/v0.2.13/nexa-clip-0.2.13-macos-x64-portable.tar.gz"
-      sha256 "4123510eecc09cc65563d5756d6ff910b39b9b6d19bb4d9e2b8761ee9c81bdd5"
+      url "https://github.com/SosomLab/nexa-clip/releases/download/v0.2.14/nexa-clip-0.2.14-macos-x64-portable.tar.gz"
+      sha256 "69a63b5b5435561bcdebd8132fcac252d0e816efee81e50f6bdcc862ac1ca9eb"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/SosomLab/nexa-clip/releases/download/v0.2.13/nexa-clip-0.2.13-linux-x64-portable.tar.gz"
-      sha256 "7eb87adce9c3b110cbdf7bbba312282fd36b3e7a55e55b3f468d46931b0aba86"
+      url "https://github.com/SosomLab/nexa-clip/releases/download/v0.2.14/nexa-clip-0.2.14-linux-x64-portable.tar.gz"
+      sha256 "668b9ae5481e651c77759e7fd0a18ba733b1a9dd49301f381c880132f6a164e6"
     end
   end
 
