@@ -15,9 +15,9 @@
 cask "nexa-beep" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.10.2"
-  sha256 arm:   "cb662902484a089e5ff16f345031c8eac6a4902494e50f55e81e86ceb786790c",
-         intel: "f7340a0dfd4ad349230e4b8cc0694e50f2b9394c817872b2ef9f36de81d99e40"
+  version "0.10.3"
+  sha256 arm:   "a23b434f224cdcf2c36a3aaa51ecdf8ab42e5ca63dff23382113af931d352dac",
+         intel: "cbb38a56c6090fd7f1d945d7a3110f4039e9131974105d62a369c61ca6da2836"
 
   url "https://github.com/SosomLab/nexa-beep/releases/download/v#{version}/nexa-beep-#{version}-macos-#{arch}.dmg"
   name "Nexa Beep"

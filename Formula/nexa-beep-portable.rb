@@ -8,25 +8,25 @@
 class NexaBeepPortable < Formula
   desc "Zero-config local network messenger (portable binary)"
   homepage "https://github.com/SosomLab/nexa-beep"
-  version "0.10.2"
+  version "0.10.3"
   # PolyForm Noncommercial 1.0.0 — SPDX 식별자가 있다(오픈소스 라이선스는 아니다).
   license "PolyForm-Noncommercial-1.0.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/SosomLab/nexa-beep/releases/download/v0.10.2/nexa-beep-0.10.2-macos-arm64-portable.tar.gz"
-      sha256 "43dc85bcbb3bd6729dd669fd275a784226b3871d8bb91acdfd93b8501a91e286"
+      url "https://github.com/SosomLab/nexa-beep/releases/download/v0.10.3/nexa-beep-0.10.3-macos-arm64-portable.tar.gz"
+      sha256 "255faeffb00593befc7d2dc6b6b851003ba17b792ed0a935b9ed6ab7e0bb6c07"
     end
     on_intel do
-      url "https://github.com/SosomLab/nexa-beep/releases/download/v0.10.2/nexa-beep-0.10.2-macos-x64-portable.tar.gz"
-      sha256 "17309c1894bde93af15561d28cd5ad2e58f5ee23265ccdba53667f4a1ac4a9e3"
+      url "https://github.com/SosomLab/nexa-beep/releases/download/v0.10.3/nexa-beep-0.10.3-macos-x64-portable.tar.gz"
+      sha256 "6b186e9792b746b95d5812bfdd2fe2491a942c45b770896ace92c2323d17d46f"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/SosomLab/nexa-beep/releases/download/v0.10.2/nexa-beep-0.10.2-linux-x64-portable.tar.gz"
-      sha256 "894197abce1dc333b47e86cc116ec0ed2681bd75f79b88009be39b44783391ce"
+      url "https://github.com/SosomLab/nexa-beep/releases/download/v0.10.3/nexa-beep-0.10.3-linux-x64-portable.tar.gz"
+      sha256 "e689a135e6ca775d30f4a9e998eb1f31c26daf4d555d74852ebe5b0a9fc32e31"
     end
   end
 
