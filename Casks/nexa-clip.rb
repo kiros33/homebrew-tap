@@ -15,9 +15,9 @@
 cask "nexa-clip" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.2.16"
-  sha256 arm:   "b9600c7ef01f1b207238dd3a21123c8f47e424dd4cba03b5e87375819f27ac8f",
-         intel: "c2fa667e580b600ee5a7e46dec9ef9e3e75e01645347b5702d7921bb82b08aa2"
+  version "0.2.17"
+  sha256 arm:   "173a4d662f86801ac01378e18bbdefc4768500ff78e9a996cc75b1aa78050dae",
+         intel: "e0759eb262f45827fd426c1ed544c91d05d711ec98e756561592b3a17c0dad29"
 
   url "https://github.com/SosomLab/nexa-clip/releases/download/v#{version}/nexa-clip-#{version}-macos-#{arch}.dmg",
       verified: "github.com/SosomLab/nexa-clip/"
