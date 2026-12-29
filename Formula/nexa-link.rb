@@ -3,24 +3,24 @@
 class NexaLink < Formula
   desc "Peer-to-peer tunnel for RDP, Screen Sharing, SSH, and PowerShell"
   homepage "https://github.com/SosomLab/nexa-link"
-  version "0.2.4"
+  version "0.2.5"
   license "PolyForm-Noncommercial-1.0.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/SosomLab/nexa-link/releases/download/v0.2.4/nexa-link-0.2.4-macos-arm64-portable.tar.gz"
-      sha256 "094bcc0e48eefac4f1aa957cf60db1e3c30935615dc08f6bb9aaf9c50133e781"
+      url "https://github.com/SosomLab/nexa-link/releases/download/v0.2.5/nexa-link-0.2.5-macos-arm64-portable.tar.gz"
+      sha256 "be80b97813099b40361d59102ada9c63017a603e4fa44b442fea6a4b78d7ea74"
     end
     on_intel do
-      url "https://github.com/SosomLab/nexa-link/releases/download/v0.2.4/nexa-link-0.2.4-macos-x64-portable.tar.gz"
-      sha256 "8401131c7656c555df50947642768ea84e525c365a12db4dee95ae585a0a7417"
+      url "https://github.com/SosomLab/nexa-link/releases/download/v0.2.5/nexa-link-0.2.5-macos-x64-portable.tar.gz"
+      sha256 "8870f9170ea81afeb9621fa750e8869a1a11995b2bcd1e7f509053a7a6eff863"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/SosomLab/nexa-link/releases/download/v0.2.4/nexa-link-0.2.4-linux-x64-portable.tar.gz"
-      sha256 "2095d85e3ccbc83301c4a9a15a4f6c748dfa453816533074eae89626c120b228"
+      url "https://github.com/SosomLab/nexa-link/releases/download/v0.2.5/nexa-link-0.2.5-linux-x64-portable.tar.gz"
+      sha256 "77e8bf0566269b2ffd9e4d915606263311548cbca32a94e97f2e3a4992aaf1cf"
     end
   end
 
